@@ -8,6 +8,8 @@ I build web apps with **React, Next.js and Python**. My recent projects explore 
 
 ### Selected projects
 
+🎮 **[Play Pocket City Rush](https://pocket-city-rush-tz.springycycle8.chatgpt.site/)** · Route three lanes of traffic and build a waterfront city in your browser. [Explore the source](https://github.com/taslimzafar/pocket-city-rush)
+
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | [**AgriFarm**](https://github.com/taslimzafar/AgriFarm-CropDiseas-Detection) | Identifies signs of crop disease in leaf photos. | React, TensorFlow.js, Flask |
