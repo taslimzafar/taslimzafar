@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="40" viewBox="0 0 99 40"><title>itch.io</title>
+<rect x=".5" y=".5" width="98" height="39" rx="10" fill="#112238" stroke="#36516c"/>
+<path d="M2 8L5 3H19L22 8V10Q20 13 17 10Q14 13 12 10Q9 13 7 10Q4 13 2 10ZM4 12V21H20V12M10 21V16H14V21" transform="translate(14 10) scale(.83)" stroke="#8ff3df" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62.5" y="26" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="bold" fill="#f2f7ff">itch.io</text></svg>
