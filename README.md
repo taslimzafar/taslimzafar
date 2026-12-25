@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/intro-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/intro-still.svg" />
   <source media="(max-width: 600px)" srcset="./assets/intro-mobile.svg" />
   <img src="./assets/intro.svg" width="100%" alt="MD Taslim · Software Developer and AI Enthusiast · I build tools for work and worlds for play." />
 </picture>
@@ -147,14 +149,20 @@ Last 365 days through 25 Dec 2026 · Brighter squares mark more contributions.
 
 <!-- /activity -->
 
-<img width="100%" src="./assets/activity.svg" alt="Contributions, active days and streaks over the last 365 days. A snake follows days with contributions." />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-still.svg" />
+  <img width="100%" src="./assets/activity.svg" alt="Contributions, active days and streaks over the last 365 days. A snake follows days with contributions." />
+</picture>
 
 <details>
 <summary>Watch the contribution chase</summary>
 
 Each gold dot is an active day. The ship follows my contribution calendar from left to right.
 
-<img width="100%" src="./assets/chase.svg" alt="An arcade ship collecting active days as two drones give chase." />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chase-still.svg" />
+  <img width="100%" src="./assets/chase.svg" alt="An arcade ship collecting active days as two drones give chase." />
+</picture>
 
 </details>
 

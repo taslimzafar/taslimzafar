@@ -160,7 +160,12 @@ def refresh():
             + f"\n\nLast 365 days through {days[-1][0]:%d %b %Y} · Brighter squares mark more contributions.\n\n"
             + end + after)
     for name, chase in [("activity", False), ("chase", True)]:
-        (ASSETS / f"{name}.svg").write_text(graphic(days, chase), encoding="utf8")
+        svg = graphic(days, chase)
+        (ASSETS / f"{name}.svg").write_text(svg, encoding="utf8")
+        still = re.sub(r'<style>.*?</style>', '<style>.runner{display:none}</style>', svg)
+        if chase:
+            still = still.replace('</svg>', '<path transform="translate(44 100)" fill="#6af4db" d="M14 0 -9 -10 -4 0 -9 10Z"/></svg>')
+        (ASSETS / f"{name}-still.svg").write_text(still, encoding="utf8")
     for svg in ASSETS.glob("*.svg"):
         ElementTree.parse(svg)
     for path in re.findall(r'(?:src|srcset)="\./([^"]+)"', text):
