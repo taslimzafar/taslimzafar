@@ -143,9 +143,9 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-**Recent pushes** · [Pocket City Rush](https://github.com/taslimzafar/pocket-city-rush) · [Shahid Collection](https://github.com/taslimzafar/E-commerce) · [Portfolio](https://github.com/taslimzafar/Taslimportfolio)
+**Recent pushes** · [Shahid Collection](https://github.com/taslimzafar/E-commerce) · [Pocket City Rush](https://github.com/taslimzafar/pocket-city-rush) · [Portfolio](https://github.com/taslimzafar/Taslimportfolio)
 
-Last 365 days through 25 Dec 2026 · Brighter squares mark more contributions.
+Last 365 days through 26 Dec 2026 · Brighter squares mark more contributions.
 
 <!-- /activity -->
 
