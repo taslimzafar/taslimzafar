@@ -9,9 +9,25 @@
 <a href="https://taslimportfolio.vercel.app/"><img src="./assets/portfolio.svg" alt="Portfolio" width="110" /></a> <a href="https://taslimportfolio.vercel.app/MD-Taslim-Resume.pdf"><img src="./assets/resume.svg" alt="Résumé" width="104" /></a> <a href="https://www.linkedin.com/in/md-taslim-developer/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="105" /></a> <a href="mailto:mdtaslimtk786@gmail.com"><img src="./assets/email.svg" alt="Email" width="87" /></a> <a href="https://taslimzafar.itch.io/pocket-city-rush"><img src="./assets/itch.svg" alt="itch.io" width="85" /></a>
 </p>
 
-I’m **MD Taslim**, a computer science student at **ABES Engineering College** in Ghaziabad (B.Tech, 2023–27). I build full-stack apps with React and Python. My projects range from a document search engine that shows its sources to a traffic game you can play in your browser.
+I’m **MD Taslim**, a computer science student at **ABES Engineering College** in Ghaziabad (B.Tech, 2023–27). I build full-stack apps with React and Python, document search tools that show their sources, and games you can play in your browser.
 
 ## Selected work
+
+<table>
+<tr>
+<td width="28%" align="center" valign="middle">
+<a href="https://taslimzafar.github.io/twinwake/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/twinwake-still.jpg" /><img width="100%" src="./assets/twinwake.gif" alt="Twinwake gameplay with two spirits moving in opposite directions toward matching goals" /></picture></a>
+</td>
+<td width="72%" valign="middle">
+<sub>PUZZLE GAME &nbsp; · &nbsp; 120 LEVELS</sub>
+<h3><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></h3>
+<p>One swipe moves two spirits in opposite directions. Can you land both on their targets in the same turn?</p>
+<p>Try the first puzzle with <kbd>↑</kbd> <kbd>↑</kbd> <kbd>→</kbd> or swipe on your phone.</p>
+<p><sub>JavaScript · Canvas · Offline play</sub></p>
+<a href="https://taslimzafar.github.io/twinwake/"><img src="./assets/play.svg" alt="🎮 Play Now" width="113" /></a> <a href="https://github.com/taslimzafar/twinwake"><img src="./assets/code.svg" alt="💻 Source Code" width="128" /></a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
