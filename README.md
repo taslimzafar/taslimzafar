@@ -15,15 +15,15 @@ I’m **MD Taslim**, a computer science student at **ABES Engineering College** 
 
 <table>
 <tr>
-<td width="28%" align="center" valign="middle">
-<a href="https://taslimzafar.github.io/twinwake/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/twinwake-still.jpg" /><img width="100%" src="./assets/twinwake.gif" alt="Twinwake gameplay with two spirits moving in opposite directions toward matching goals" /></picture></a>
+<td width="40%" align="center" valign="middle">
+<a href="https://taslimzafar.github.io/twinwake/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/twinwake-still.jpg" /><img width="205" src="./assets/twinwake.gif" alt="Twinwake gameplay with two spirits moving in opposite directions toward matching goals" /></picture></a>
 </td>
-<td width="72%" valign="middle">
+<td width="60%" valign="middle">
 <sub>PUZZLE GAME &nbsp; · &nbsp; 120 LEVELS</sub>
 <h3><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></h3>
-<p>One swipe moves two spirits in opposite directions. Can you land both on their targets in the same turn?</p>
-<p>Try the first puzzle with <kbd>↑</kbd> <kbd>↑</kbd> <kbd>→</kbd> or swipe on your phone.</p>
-<p><sub>JavaScript · Canvas · Offline play</sub></p>
+<p>One swipe moves two spirits in opposite directions. Land both on their targets in the same turn.</p>
+<p>First puzzle &nbsp; <kbd>↑</kbd> <kbd>↑</kbd> <kbd>→</kbd></p>
+<p><sub>JavaScript · Canvas · PWA</sub></p>
 <a href="https://taslimzafar.github.io/twinwake/"><img src="./assets/play.svg" alt="🎮 Play Now" width="113" /></a> <a href="https://github.com/taslimzafar/twinwake"><img src="./assets/code.svg" alt="💻 Source Code" width="128" /></a>
 </td>
 </tr>
