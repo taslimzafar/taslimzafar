@@ -3,15 +3,14 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
-import json
 import os
 import re
 import time
-from feed import activity, label, week
+from feed import OWNER, activity, week
+from projects import discover, link, render_projects
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
-OWNER = "taslimzafar"
 
 
 def get(url):
@@ -26,26 +25,6 @@ def get(url):
             if not delay:
                 raise
             time.sleep(delay)
-
-
-def projects():
-    # Only link public original repositories. Never insert untrusted descriptions.
-    result = []
-    page = 1
-    while True:
-        rows = json.loads(get(f"https://api.github.com/users/{OWNER}/repos?type=owner&per_page=100&page={page}"))
-        for r in rows:
-            if (not r["fork"] and not r["private"] and not r["archived"]
-                    and r["language"] and r["size"] and r["name"] not in
-                    {OWNER, "Travel_Pal", "fsd6_sem2026", "AgenticAi"}
-                    and re.fullmatch(r"[\w.-]+", r["name"])):
-                result.append(r)
-        if len(rows) < 100:
-            break
-        page += 1
-    if not result:
-        raise ValueError("No public projects returned")
-    return sorted(result, key=lambda r: r["pushed_at"], reverse=True)
 
 
 def calendar(html):
@@ -144,13 +123,16 @@ def graphic(days, chase=False):
 
 def refresh():
     days = calendar(get(f"https://github.com/users/{OWNER}/contributions"))
-    repos = projects()
-    recent = [f'[{label(r["full_name"])}](https://github.com/{r["full_name"]})' for r in repos[:3]]
-    feed = activity(get, repos)
+    repos = discover(get)
+    pushed = sorted((r for r in repos if r.get("pushed_at") and r.get("size")),
+                    key=lambda r: r["pushed_at"], reverse=True)
+    recent = [link(r) for r in pushed[:3]]
+    feed = activity(get, pushed)
     (ASSETS / "week.svg").write_text(week(days), encoding="utf8")
     start, end = "<!-- activity -->", "<!-- /activity -->"
     readme = ROOT / "README.md"
-    before, rest = readme.read_text(encoding="utf8").split(start)
+    updated = render_projects(readme.read_text(encoding="utf8"), repos)
+    before, rest = updated.split(start)
     _, after = rest.split(end)
     text = (before + start + '\n\n<img width="100%" src="./assets/week.svg" '
             + f'alt="Daily contributions for the seven days through {days[-1][0]:%d %b %Y}: '

@@ -70,6 +70,9 @@ I’m **MD Taslim**, a computer science student at **ABES Engineering College** 
 </tr>
 </table>
 
+<!-- new-projects -->
+<!-- /new-projects -->
+
 <details>
 <summary><strong>Try two Python tools</strong> · DocuRAG and PaperForge Studio</summary>
 
@@ -144,6 +147,30 @@ These browser demos load Python on first use. DocuRAG runs the text retrieval en
 
 </details>
 
+<!-- project-directory -->
+
+<details>
+<summary><strong>Browse all 11 projects</strong> · Newest first</summary>
+
+<table>
+<tr><th align="left" width="600">Project</th><th align="left" width="240">Main language</th></tr>
+<tr><td><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></td><td>JavaScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></td><td>HTML</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a></td><td>JavaScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/Question-Paper-Generator">PaperForge Studio</a></td><td>Python</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/RAG_Based_DocumentAnalyser">DocuRAG</a></td><td>Python</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/AgriFarm-CropDiseas-Detection">AgriFarm</a></td><td>TypeScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/Enterprise-Ai-Assistant">Enterprise AI Assistant</a></td><td>Python</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/Taslimportfolio">Portfolio</a></td><td>TypeScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/newsahayakx">Sahayak</a></td><td>JavaScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/RecipeFinder">RecipeFinder</a></td><td>JavaScript</td></tr>
+<tr><td><a href="https://github.com/taslimzafar/Sushi-Restaurant">Sushi Restaurant</a></td><td>CSS</td></tr>
+</table>
+
+</details>
+
+<!-- /project-directory -->
+
 ## Tools and interests
 
 <picture>
@@ -171,7 +198,7 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 <tr><td valign="top"><sub>23&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/pocket-city-rush"><strong>Published</strong></a></td><td><strong><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></strong><br/>Made the repository public</td></tr>
 </table>
 
-**Latest project updates** · [Twinwake](https://github.com/taslimzafar/twinwake) · [Shahid Collection](https://github.com/taslimzafar/E-commerce) · [Pocket City Rush](https://github.com/taslimzafar/pocket-city-rush)
+**Latest project updates** · <a href="https://github.com/taslimzafar/twinwake">Twinwake</a> · <a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a> · <a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a>
 
 ### Contribution history
 
