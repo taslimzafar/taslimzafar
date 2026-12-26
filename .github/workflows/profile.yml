@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/profile.yml'
       - 'scripts/**'
+      - 'assets/**'
       - 'README.md'
 permissions:
   contents: write
@@ -21,12 +22,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Test activity rendering
+      - name: Test project discovery and public activity
         run: python3 -B -m unittest discover -s scripts
-      - name: Refresh public data and validate assets
+      - name: Refresh project directory, activity and contribution charts
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/refresh.py
+        run: python3 -B scripts/refresh.py
       - name: Publish only changed files
         if: github.event_name != 'push'
         run: |
@@ -34,5 +35,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public activity, projects and contribution charts'
+          git commit -m 'Sync the project directory, public activity and contribution charts'
           git push origin HEAD:main
