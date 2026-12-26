@@ -7,6 +7,7 @@ import json
 import os
 import re
 import time
+from feed import activity, label, week
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
@@ -144,20 +145,18 @@ def graphic(days, chase=False):
 def refresh():
     days = calendar(get(f"https://github.com/users/{OWNER}/contributions"))
     repos = projects()
-    names = {"pocket-city-rush":"Pocket City Rush", "AgriFarm-CropDiseas-Detection":"AgriFarm",
-             "RAG_Based_DocumentAnalyser":"DocuRAG", "Question-Paper-Generator":"PaperForge Studio",
-             "Enterprise-Ai-Assistant":"Enterprise AI Assistant", "newsahayakx":"Sahayak",
-             "E-commerce":"Shahid Collection", "Taslimportfolio":"Portfolio", "Sushi-Restaurant":"Sushi Restaurant"}
-    recent = []
-    for r in repos[:3]:
-        name = r["name"]
-        recent.append(f'[{names.get(name, name)}](https://github.com/{OWNER}/{name})')
+    recent = [f'[{label(r["full_name"])}](https://github.com/{r["full_name"]})' for r in repos[:3]]
+    feed = activity(get, repos)
+    (ASSETS / "week.svg").write_text(week(days), encoding="utf8")
     start, end = "<!-- activity -->", "<!-- /activity -->"
     readme = ROOT / "README.md"
     before, rest = readme.read_text(encoding="utf8").split(start)
     _, after = rest.split(end)
-    text = (before + start + "\n\n**Recent pushes** · " + " · ".join(recent)
-            + f"\n\nLast 365 days through {days[-1][0]:%d %b %Y} · Brighter squares mark more contributions.\n\n"
+    text = (before + start + '\n\n<img width="100%" src="./assets/week.svg" '
+            + f'alt="Daily contributions for the seven days through {days[-1][0]:%d %b %Y}: '
+            + ", ".join(f"{d:%a} {n}" for d, n in days[-7:]) + '" />\n\n'
+            + feed + "\n\n**Latest project updates** · " + " · ".join(recent)
+            + f"\n\n### Contribution history\n\nLast 365 days through {days[-1][0]:%d %b %Y} · Brighter squares mark more contributions.\n\n"
             + end + after)
     for name, chase in [("activity", False), ("chase", True)]:
         svg = graphic(days, chase)

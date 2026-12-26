@@ -143,7 +143,21 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-**Recent pushes** · [Shahid Collection](https://github.com/taslimzafar/E-commerce) · [Pocket City Rush](https://github.com/taslimzafar/pocket-city-rush) · [Portfolio](https://github.com/taslimzafar/Taslimportfolio)
+<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 26 Dec 2026: Sun 1, Mon 8, Tue 1, Wed 1, Thu 7, Fri 4, Sat 29" />
+
+<table>
+<tr><th align="left">Date (UTC)</th><th width="900" align="left">Recent public activity</th></tr>
+<tr><td valign="top"><sub>26&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/twinwake/commit/836f3b94c0c8ee90e5e25ee22130950d8d16b244"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></strong><br/>Add persistent one-tap mute and restore for music and effects during play</td></tr>
+<tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/E-commerce/commit/a6104f5baca4736e081d85f8cb3514f0d6f2e61d"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a></strong><br/>Document local editing, image approval and Cloudflare publishing</td></tr>
+<tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/taslimzafar/commit/e26ecca360b6984942714e177bd49f6803caf692"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/taslimzafar">GitHub profile</a></strong><br/>Updated main</td></tr>
+<tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/pocket-city-rush/commit/a777dcf0129fe529890b13ebbddf5bc4c237ed86"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></strong><br/>Showcase Skyline gameplay with a direct play button and release guide</td></tr>
+<tr><td valign="top"><sub>23&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Enterprise-Ai-Assistant"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Enterprise-Ai-Assistant">Enterprise AI Assistant</a></strong><br/>Saved a repository</td></tr>
+<tr><td valign="top"><sub>23&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/pocket-city-rush"><strong>Published</strong></a></td><td><strong><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></strong><br/>Made the repository public</td></tr>
+</table>
+
+**Latest project updates** · [Twinwake](https://github.com/taslimzafar/twinwake) · [Shahid Collection](https://github.com/taslimzafar/E-commerce) · [Pocket City Rush](https://github.com/taslimzafar/pocket-city-rush)
+
+### Contribution history
 
 Last 365 days through 26 Dec 2026 · Brighter squares mark more contributions.
 
