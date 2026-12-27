@@ -71,6 +71,11 @@ I’m **MD Taslim**, a computer science student at **ABES Engineering College** 
 </table>
 
 <!-- new-projects -->
+
+### More recent projects
+
+<p><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>JavaScript</p>
+
 <!-- /new-projects -->
 
 <details>
@@ -150,10 +155,11 @@ These browser demos load Python on first use. DocuRAG runs the text retrieval en
 <!-- project-directory -->
 
 <details>
-<summary><strong>Browse all 11 projects</strong> · Newest first</summary>
+<summary><strong>Browse all 12 projects</strong> · Newest first</summary>
 
 <table>
 <tr><th align="left" width="600">Project</th><th align="left" width="240">Main language</th></tr>
+<tr><td><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></td><td>JavaScript</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></td><td>JavaScript</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></td><td>HTML</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a></td><td>JavaScript</td></tr>
@@ -186,16 +192,16 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 27 Dec 2026: Mon 8, Tue 1, Wed 1, Thu 7, Fri 4, Sat 29, Sun 11" />
+<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 27 Dec 2026: Mon 8, Tue 1, Wed 1, Thu 7, Fri 4, Sat 29, Sun 12" />
 
 <table>
 <tr><th align="left">Date (UTC)</th><th width="900" align="left">Recent public activity</th></tr>
+<tr><td valign="top"><sub>27&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/tafika-agency"><strong>Published</strong></a></td><td><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>Made the repository public</td></tr>
 <tr><td valign="top"><sub>27&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/twinwake/commit/4fd8053fda5b6c707e03ab9e6c9fc9693c726ce6"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></strong><br/>Add Install Game to the home screen with native prompts and mobile installation guides</td></tr>
+<tr><td valign="top"><sub>26&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/taslimzafar/commit/078cec467ccd468eab152b1e045e89aaba0c71df"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/taslimzafar">GitHub profile</a></strong><br/>Updated main</td></tr>
 <tr><td valign="top"><sub>26&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/twinwake/commit/836f3b94c0c8ee90e5e25ee22130950d8d16b244"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></strong><br/>Updated main</td></tr>
 <tr><td valign="top"><sub>26&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/twinwake"><strong>Created</strong></a></td><td><strong><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></strong><br/>Branch · main</td></tr>
 <tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/E-commerce/commit/a6104f5baca4736e081d85f8cb3514f0d6f2e61d"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a></strong><br/>Document local editing, image approval and Cloudflare publishing</td></tr>
-<tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/taslimzafar/commit/e26ecca360b6984942714e177bd49f6803caf692"><strong>Pushed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/taslimzafar">GitHub profile</a></strong><br/>Updated main</td></tr>
-<tr><td valign="top"><sub>25&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/pocket-city-rush/commit/a777dcf0129fe529890b13ebbddf5bc4c237ed86"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></strong><br/>Showcase Skyline gameplay with a direct play button and release guide</td></tr>
 </table>
 
 **Latest project updates** · <a href="https://github.com/taslimzafar/twinwake">Twinwake</a> · <a href="https://github.com/taslimzafar/E-commerce">Shahid Collection</a> · <a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a>
