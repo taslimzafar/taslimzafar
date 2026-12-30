@@ -74,6 +74,7 @@ I’m **MD Taslim**, a computer science student at **ABES Engineering College** 
 
 ### More recent projects
 
+<p><strong><a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a></strong><br/>HTML · TITAN BREAKERS — FAULTLINE &#124; A single-player 3D mech combat game with six chassis,…</p>
 <p><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>Astro</p>
 
 <!-- /new-projects -->
@@ -155,10 +156,11 @@ These browser demos load Python on first use. DocuRAG runs the text retrieval en
 <!-- project-directory -->
 
 <details>
-<summary><strong>Browse all 12 projects</strong> · Newest first</summary>
+<summary><strong>Browse all 13 projects</strong> · Newest first</summary>
 
 <table>
 <tr><th align="left" width="600">Project</th><th align="left" width="240">Main language</th></tr>
+<tr><td><a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a></td><td>HTML</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></td><td>Astro</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/twinwake">Twinwake</a></td><td>JavaScript</td></tr>
 <tr><td><a href="https://github.com/taslimzafar/pocket-city-rush">Pocket City Rush</a></td><td>HTML</td></tr>
@@ -192,19 +194,19 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 30 Dec 2026: Thu 7, Fri 4, Sat 29, Sun 12, Mon 3, Tue 0, Wed 0" />
+<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 30 Dec 2026: Thu 7, Fri 4, Sat 29, Sun 12, Mon 3, Tue 0, Wed 1" />
 
 <table>
 <tr><th align="left">Date (UTC)</th><th width="900" align="left">Recent public activity</th></tr>
+<tr><td valign="top"><sub>30&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/titan-breakers-faultline/commit/14f79cdc61a223ac5b69f1ed90fb36ae2d6736f7"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a></strong><br/>Update game and offline download links after repository rename</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/tafika-agency"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>Saved a repository</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Taslimportfolio/commit/b4dda9e35b6fc6e09bc5d31b4a140f9a4252ced5"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Taslimportfolio">Portfolio</a></strong><br/>Build reversible WebGL portrait flight and interactive project explorer</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment">Binaire-FreznelAI-Assessment</a></strong><br/>Saved a repository</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment"><strong>Forked</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment">Binaire-FreznelAI-Assessment</a></strong><br/>Forked from Binaire-0101/FreznelAI-Assessment-1</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/Binaire-0101/FreznelAI-Assessment-1"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/Binaire-0101/FreznelAI-Assessment-1">Binaire-0101/FreznelAI-Assessment-1</a></strong><br/>Saved a repository</td></tr>
-<tr><td valign="top"><sub>27&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/tafika-agency/commit/73b2c4400fdfc9bb418d442e3f00c3036db095f0"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>Build TAFIKA agency site and inquiry Worker</td></tr>
 </table>
 
-**Latest project updates** · <a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a> · <a href="https://github.com/taslimzafar/Taslimportfolio">Portfolio</a> · <a href="https://github.com/taslimzafar/twinwake">Twinwake</a>
+**Latest project updates** · <a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a> · <a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a> · <a href="https://github.com/taslimzafar/Taslimportfolio">Portfolio</a>
 
 ### Contribution history
 
