@@ -194,11 +194,11 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 31 Dec 2026: Fri 4, Sat 29, Sun 12, Mon 3, Tue 0, Wed 1, Thu 2" />
+<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 31 Dec 2026: Fri 4, Sat 29, Sun 12, Mon 3, Tue 0, Wed 1, Thu 3" />
 
 <table>
 <tr><th align="left">Date (UTC)</th><th width="900" align="left">Recent public activity</th></tr>
-<tr><td valign="top"><sub>30&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/titan-breakers-faultline/commit/14f79cdc61a223ac5b69f1ed90fb36ae2d6736f7"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a></strong><br/>Update game and offline download links after repository rename</td></tr>
+<tr><td valign="top"><sub>31&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/titan-breakers-faultline/commit/12e9ffd4d06df1e961470bc6333e3305dfea0f62"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/titan-breakers-faultline">titan-breakers-faultline</a></strong><br/>Upgrade Faultline combat, progression, audio and rendering with release QA</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/tafika-agency"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/taslimzafar/tafika-agency">tafika-agency</a></strong><br/>Saved a repository</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Taslimportfolio/commit/b4dda9e35b6fc6e09bc5d31b4a140f9a4252ced5"><strong>Committed</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Taslimportfolio">Portfolio</a></strong><br/>Build reversible WebGL portrait flight and interactive project explorer</td></tr>
 <tr><td valign="top"><sub>28&nbsp;Dec</sub><br/><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment"><strong>Starred</strong></a></td><td><strong><a href="https://github.com/taslimzafar/Binaire-FreznelAI-Assessment">Binaire-FreznelAI-Assessment</a></strong><br/>Saved a repository</td></tr>
