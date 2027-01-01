@@ -194,7 +194,7 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 <!-- activity -->
 
-<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 31 Dec 2026: Fri 4, Sat 29, Sun 12, Mon 3, Tue 0, Wed 1, Thu 3" />
+<img width="100%" src="./assets/week.svg" alt="Daily contributions for the seven days through 01 Jan 2027: Sat 29, Sun 12, Mon 3, Tue 0, Wed 1, Thu 3, Fri 0" />
 
 <table>
 <tr><th align="left">Date (UTC)</th><th width="900" align="left">Recent public activity</th></tr>
@@ -210,7 +210,7 @@ I also practice algorithms in C++ and [server-side JavaScript](https://github.co
 
 ### Contribution history
 
-Last 365 days through 31 Dec 2026 · Brighter squares mark more contributions.
+Last 365 days through 01 Jan 2027 · Brighter squares mark more contributions.
 
 <!-- /activity -->
 
